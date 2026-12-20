@@ -3,70 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CodeAlpha — Image Gallery</title>
+  <title>CodeAlpha — Calculator</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <h1>Visual Showcase</h1>
-    <p>Filter by category or click any image to open the lightbox</p>
-    <div class="filters">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="nature">Nature</button>
-      <button class="filter-btn" data-filter="architecture">Architecture</button>
-      <button class="filter-btn" data-filter="tech">Tech</button>
+  <main class="calculator" aria-label="Calculator">
+    <div class="display">
+      <div class="expression" id="expression">0</div>
+      <div class="result" id="result">0</div>
     </div>
-  </header>
 
-  <main class="gallery" id="gallery">
-    <div class="gallery-item" data-category="nature">
-      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="Mountain Lake" />
-      <div class="caption">Alpine Lake Sunrise</div>
-    </div>
-    <div class="gallery-item" data-category="architecture">
-      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Glass Skyscrapers" />
-      <div class="caption">Urban Geometry</div>
-    </div>
-    <div class="gallery-item" data-category="tech">
-      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Circuit Board" />
-      <div class="caption">Hardware Architecture</div>
-    </div>
-    <div class="gallery-item" data-category="nature">
-      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="Forest Sunlight" />
-      <div class="caption">Misty Pine Forest</div>
-    </div>
-    <div class="gallery-item" data-category="architecture">
-      <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80" alt="Minimal Interior" />
-      <div class="caption">Minimalist Living Space</div>
-    </div>
-    <div class="gallery-item" data-category="tech">
-      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80" alt="Code on Screen" />
-      <div class="caption">Clean Code Workflow</div>
-    </div>
-    <div class="gallery-item" data-category="nature">
-      <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80" alt="Mountain Ridge" />
-      <div class="caption">Golden Hour Ridge</div>
-    </div>
-    <div class="gallery-item" data-category="architecture">
-      <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=900&q=80" alt="Modern Bridge" />
-      <div class="caption">Symmetrical Facade</div>
-    </div>
-    <div class="gallery-item" data-category="tech">
-      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Developer Desk" />
-      <div class="caption">Developer Workspace</div>
+    <div class="buttons">
+      <button class="btn util" data-action="clear">AC</button>
+      <button class="btn util" data-action="delete">DEL</button>
+      <button class="btn util" data-value="%">%</button>
+      <button class="btn op" data-value="/">÷</button>
+
+      <button class="btn" data-value="7">7</button>
+      <button class="btn" data-value="8">8</button>
+      <button class="btn" data-value="9">9</button>
+      <button class="btn op" data-value="*">×</button>
+
+      <button class="btn" data-value="4">4</button>
+      <button class="btn" data-value="5">5</button>
+      <button class="btn" data-value="6">6</button>
+      <button class="btn op" data-value="-">−</button>
+
+      <button class="btn" data-value="1">1</button>
+      <button class="btn" data-value="2">2</button>
+      <button class="btn" data-value="3">3</button>
+      <button class="btn op" data-value="+">+</button>
+
+      <button class="btn span-2" data-value="0">0</button>
+      <button class="btn" data-value=".">.</button>
+      <button class="btn eq" data-action="equals">=</button>
     </div>
   </main>
-
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox" aria-hidden="true">
-    <button class="lightbox-close" id="closeBtn" aria-label="Close">&times;</button>
-    <button class="lightbox-nav prev" id="prevBtn" aria-label="Previous">&#10094;</button>
-    <div class="lightbox-content">
-      <img id="lightboxImg" src="" alt="" />
-      <p id="lightboxCaption"></p>
-    </div>
-    <button class="lightbox-nav next" id="nextBtn" aria-label="Next">&#10095;</button>
-  </div>
 
   <script src="script.js"></script>
 </body>

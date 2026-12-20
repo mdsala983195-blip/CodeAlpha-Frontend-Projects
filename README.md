@@ -1,15 +1,16 @@
-# CodeAlpha_ImageGallery
+# CodeAlpha_Calculator
 
-Responsive Image Gallery built for the **CodeAlpha Frontend Development Internship** (Task 1).
+Interactive Calculator web app built for the **CodeAlpha Frontend Development Internship** (Task 2).
 
 ## Features
-- Responsive CSS Grid layout with smooth hover zoom and caption reveals
-- Category filtering (`All`, `Nature`, `Architecture`, `Tech`)
-- Interactive Lightbox modal with Next / Previous navigation
-- Keyboard support (`ArrowLeft`, `ArrowRight`, `Escape`)
+- Core arithmetic operations: Addition (`+`), Subtraction (`−`), Multiplication (`×`), Division (`÷`), and Percentage (`%`)
+- Live expression preview and real-time calculation display
+- Clear (`AC`) and Backspace (`DEL`) controls
+- Full keyboard support (`0-9`, operators, `Enter`/`=`, `Backspace`, `Escape`)
+- Clean handling for division by zero and decimal validation
 
 ## How to Run Locally
-1. Open the `CodeAlpha_ImageGallery` folder in **VS Code**.
+1. Open the `CodeAlpha_Calculator` folder in **VS Code**.
 2. Open `index.html` with the **Live Server** extension (or open it directly in any browser).
 
 ## Author
